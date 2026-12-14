@@ -1,4 +1,4 @@
-FROM node:24-alpine
+FROM node:24.24.0-alpine
 
 ENV MOCKO_URL= \
     MOCKO_TIMEOUT=30000
